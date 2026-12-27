@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en"><head><meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; worker-src blob:; connect-src 'none'"><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer"><meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0c1216"><title>Relay · Network Lab</title>
+<link rel="icon" href="data:,">  <script type="module" crossorigin src="./assets/index-BjY4WU5q.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-D8C5sb7Q.css">
+</head>
+<body data-station="room">
+<main>
+<canvas aria-label="First-person view of the network lab"></canvas>
+<div id="still" hidden></div><div class="shade"></div>
+<div id="loading">PREPARING EQUIPMENT</div>
+<header>
+  <div class="brand"><i></i><i></i><i></i><strong>RELAY</strong></div>
+  <span class="divider"></span><span class="where">NETWORK LAB &nbsp; / &nbsp; <b id="where">01</b></span>
+  <div class="right"><button id="feedback">Feedback</button><button id="sound" aria-pressed="true">Sound on</button><button id="notes"><span data-icon="book"></span>Field notes</button>
+  <button id="brief"><span data-icon="list"></span>Work order</button>
+  <button id="reset" aria-label="Reset lab" title="Reset lab"><span data-icon="reset"></span></button></div>
+</header>
+<div id="welcome">
+  <small><i></i> COMMISSIONING &nbsp; 01</small>
+  <h1>First link</h1>
+  <p id="objective">Inspect the switch in rack A01 and bring it online.</p>
+</div>
+<button class="target" id="boxSpot" data-go="carton"><i></i><span>SW1 <b>Delivery</b></span></button>
+<button class="target" id="swSpot" data-go="switch"><i></i><span>A01 <b>Rack</b></span></button>
+<button class="target" id="ltSpot" data-go="laptop"><i></i><span>LT1 <b>Laptop</b></span></button>
+<section id="handling" hidden>
+ <div class="caption"><small id="part"></small><h2 id="task"></h2><p id="hint"></p></div>
+ <div class="belt" id="actions">
+   <div id="unbox"><button id="carton" class="gold"></button></div>
+   <div id="mount">
+    <button id="align" class="gold">Slide into U29</button>
+    <div id="screws"><button id="screw0">Upper left</button><button id="screw1">Lower left</button><button id="screw2">Upper right</button><button id="screw3">Lower right</button></div>
+   </div>
+   <div id="feed"><button id="inlet">SW1 · C13</button><button id="outlet">PDU · C14</button><button id="breaker">PDU</button></div>
+   <div id="peers"><button id="peerLT1">LT1 · Ethernet</button><button id="peerH1">H1 · Ethernet</button><button id="usb">LT1 · USB</button></div>
+   <button id="next" class="gold"></button>
+ </div>
+</section>
+<section id="panel" hidden>
+  <div class="caption"><small>RACK A01 &nbsp; / &nbsp; U29</small><h2>SW1 <em>24-port switch</em></h2>
+    <p id="instruction"></p></div>
+  <div class="supply"><span id="status"></span><button id="power"><span data-icon="power"></span><b>Rear power</b></button></div>
+  <div class="belt">
+    <div class="ports" aria-label="Switch ports"></div>
+    <div class="leads">
+      <button class="lead" id="LT1"><span data-icon="plug"></span><span>LT1 · Laptop<small>Free</small></span></button>
+      <button class="lead" id="H1"><span data-icon="plug"></span><span>H1 · Test host<small>Free</small></span></button>
+      <button id="unplug">Press latch & pull</button>
+      <button class="lead serial" id="serial"><span data-icon="plug"></span><span>USB console<small>Attach</small></span></button>
+    </div>
+  </div>
+</section>
+<section id="computer" hidden>
+  <div class="title"><small>LT1 &nbsp; / &nbsp; FIELD TERMINAL</small><span id="com"></span></div>
+  <div class="tabs">
+    <button data-tab="shell">Terminal</button><button data-tab="terminal">Console</button><button data-tab="network">Interfaces</button>
+    <button data-tab="trace">Packet trace</button><button id="ping">Ping H1 <span data-icon="send"></span></button>
+  </div>
+  <div id="shell" class="pane" hidden>
+    <pre id="shellLog" role="log">LT1 · Local network namespace</pre>
+    <form id="local"><label for="linux">operator@lt1:~$</label><input id="linux" maxlength="160" autocomplete="off" spellcheck="false" aria-label="LT1 shell"></form>
+  </div>
+  <div id="terminal" class="pane"><pre id="log" role="log"></pre>
+    <form id="command"><label id="prompt" for="cmd">Offline</label><input id="cmd" maxlength="160" autocomplete="off" spellcheck="false" autocapitalize="off" aria-label="Switch console command" disabled></form>
+    <div id="offline"><span></span><button id="connect">Inspect cables</button></div>
+  </div>
+  <div id="network" class="pane" hidden></div><div id="trace" class="pane" hidden><p>Run a ping to see how the two hosts exchange frames.</p></div>
+</section>
+<div id="hover" hidden></div><div id="toast" role="status" hidden></div>
+<nav aria-label="Lab stations">
+<button data-go="room"><kbd>1</kbd><span data-icon="room"></span>Room</button>
+<button data-go="carton"><kbd>2</kbd>Delivery</button>
+<button data-go="switch"><kbd>3</kbd>Rack</button>
+<button data-go="rear"><kbd>4</kbd>Power</button>
+<button data-go="desk"><kbd>5</kbd>Cables</button>
+<button data-go="laptop"><kbd>6</kbd>Laptop</button>
+</nav>
+<div id="controls"></div><div id="mode"></div>
+<dialog id="drawer"><button id="close" aria-label="Close">×</button>
+<section id="feedbackForm"><small>RELAY &nbsp; / &nbsp; EARLY PREVIEW 03</small><h2>How did it feel?</h2>
+<p>What felt like handling real equipment? Where did you hesitate or get stuck?</p>
+<p>Include your browser, the station and what you expected. GitHub issues are public and require a GitHub account. Leave out real credentials, device names and network information.</p>
+<p><a class="gold" target="_blank" rel="noopener noreferrer" href="https://github.com/sruthik27/relay-network-lab/issues/new?title=Preview%2003%20feedback&amp;body=Browser%20and%20station%3A%20%0A%0AWhat%20I%20tried%3A%20%0A%0AWhat%20happened%3A%20%0A%0AWhat%20I%20expected%3A%20">Open a public issue ↗</a></p>
+<p>Prefer private feedback? Send your comments directly to the person who shared this link. The lab does not upload your session. Refreshing starts over.</p></section>
+<section id="manual"><small>FIELD NOTES &nbsp; / &nbsp; 01</small><h2>Two hosts, one switch</h2>
+<p>A network lets devices exchange information. This lab is an isolated room where you can change a connection and inspect the result safely.</p>
+<h3>Receiving SW1</h3><p>Unpack the switch at the bench. This unit arrives with mounting ears. In rack A01 a temporary support holds it at U29 while you secure both ears to the prepared cage nuts. Select all four screw positions.</p>
+<h3>Rack power</h3><p>The power distribution unit (PDU) feeds equipment inside this rack. Compare the simulated equipment ratings on the rear panels. Use the C13 end at the switch and the C14 end at the PDU. The lab interlock requires the PDU off for cable changes. SW1 starts when it receives power.</p>
+<h3>01 &nbsp; Physical link</h3><p>Each numbered socket is a port. A switch learns which devices are behind its ports. Seat the host ends under Cables. At the front of the rack, drag a lead to its port or select the lead and click the socket. Patch the blue laptop lead and the orange test host lead into different ports. Watch the link indicators.</p>
+<p>In 3D, pull a seated Ethernet plug down to unlatch it. Click the cable in the room to trace it. You can also select an occupied port and use Press latch &amp; pull.</p>
+<h3>02 &nbsp; Test delivery</h3><p>Open the laptop and ping H1. A ping sends an echo request and waits for a reply. The first attempt can also show ARP, the way a host finds a local device’s hardware address.</p>
+<h3>03 &nbsp; Separate traffic</h3><p>A VLAN creates a separate local network inside the switch. Move one connected port into VLAN 10. Predict what happens to the light and the next ping. Move the second port, test again, then save.</p>
+<p>Terminal runs on LT1. Enter help for the simulated Linux command set. Network Settings includes a bench override for the separate test host. Packet Capture shows the most recent probe.</p>
+<h3>04 &nbsp; Console</h3><p>The USB console is a separate management cable. It can work when Ethernet is down. Type a question mark and press Enter for help in the current command mode.</p>
+<details><summary>Reveal example commands for ports 1 and 2</summary><pre>enable
+configure terminal
+interface Gi1/0/1
+switchport access vlan 10
+exit
+interface Gi1/0/2
+switchport access vlan 10
+end
+show vlan brief
+copy running-config startup-config</pre></details>
+</section>
+<section id="job"><small>WORK ORDER &nbsp; / &nbsp; 01</small><h2>First link</h2>
+<p>Receive SW1, secure it at U29 and connect its power lead to outlet 01. Connect both ends of each Ethernet cable and the USB console.</p><p>Commission a private test bench. Keep the test host and laptop together on VLAN 10. Leave port 3 available in VLAN 1 for an independent check.</p>
+<ul><li>Use ports 1 and 2, in either order.</li><li>LT1 &nbsp; 10.10.10.10 /24</li><li>H1 &nbsp; 10.10.10.20 /24</li><li>Retain service after restarting SW1.</li></ul>
+<p>Run verification on isolated copies of your configuration. Your live session stays intact.</p>
+<button class="gold" id="verify">Verify commission</button><div id="results" aria-live="polite"></div></section>
+<section id="restart"><small>SESSION CONTROL</small><h2>Reset this lab?</h2><p>Resetting clears all connections, commands and switch settings, including the simulated startup configuration.</p><button class="gold" id="erase">Reset lab</button></section>
+</dialog>
+</main></body></html>
