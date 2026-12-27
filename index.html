@@ -2,8 +2,8 @@
 <html lang="en"><head><meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; worker-src blob:; connect-src 'none'"><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="referrer" content="no-referrer"><meta name="robots" content="noindex,nofollow">
 <meta name="theme-color" content="#0c1216"><title>Relay · Network Lab</title>
-<link rel="icon" href="data:,">  <script type="module" crossorigin src="./assets/index-Rf3ImXAb.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-D8C5sb7Q.css">
+<link rel="icon" href="data:,">  <script type="module" crossorigin src="./assets/index-BKoxQbrB.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-JcjU9W9Z.css">
 </head>
 <body data-station="room">
 <main>
@@ -13,7 +13,7 @@
 <header>
   <div class="brand"><i></i><i></i><i></i><strong>RELAY</strong></div>
   <span class="divider"></span><span class="where">NETWORK LAB &nbsp; / &nbsp; <b id="where">01</b></span>
-  <div class="right"><button id="feedback">Feedback</button><button id="sound" aria-pressed="true">Sound on</button><button id="notes"><span data-icon="book"></span>Field notes</button>
+  <div class="right"><button id="saves" aria-label="Checkpoints"><span data-icon="save"></span><span class="saveLabel">Checkpoints</span><span id="saveBadge">Opening…</span></button><button id="feedback">Feedback</button><button id="sound" aria-pressed="true">Sound on</button><button id="notes"><span data-icon="book"></span>Field notes</button>
   <button id="brief"><span data-icon="list"></span>Work order</button>
   <button id="reset" aria-label="Reset lab" title="Reset lab"><span data-icon="reset"></span></button></div>
 </header>
@@ -79,11 +79,25 @@
 </nav>
 <div id="controls"></div><div id="mode"></div>
 <dialog id="drawer"><button id="close" aria-label="Close">×</button>
-<section id="feedbackForm"><small>RELAY &nbsp; / &nbsp; EARLY PREVIEW 03</small><h2>How did it feel?</h2>
+<section id="savePanel">
+<small>LOCAL STORAGE &nbsp; / &nbsp; FIRST LINK</small>
+<h2>Checkpoints</h2>
+<div id="saveStatus" role="status"></div>
+<p>Return to this site in the same browser profile to resume automatically. Export a copy before clearing site data or changing devices.</p>
+<div id="saveSummary"></div>
+<label for="saveName">Checkpoint name</label>
+<div class="saveControls"><input id="saveName" maxlength="60" autocomplete="off"><button class="gold" id="createSave">Save</button></div>
+<div class="saveControls"><button id="exportSave">Export current lab</button><button id="importSave">Resume from file</button><input hidden type="file" accept=".json,application/json" id="saveFile"></div>
+<h3>Saved checkpoints</h3>
+<p>Resuming keeps a backup of your current lab. A checkpoint preserves unsaved edits without copying them to switch startup.</p>
+<div id="saveList"></div>
+<p>Only lab state and your station are saved. Terminal history, typed input and packet traces stay out of saves. Anyone with this browser profile can open local saves.</p>
+</section>
+<section id="feedbackForm"><small>RELAY &nbsp; / &nbsp; EARLY PREVIEW 04</small><h2>How did it feel?</h2>
 <p>What felt like handling real equipment? Where did you hesitate or get stuck?</p>
 <p>Include your browser, the station and what you expected. GitHub issues are public and require a GitHub account. Leave out real credentials, device names and network information.</p>
-<p><a class="gold" target="_blank" rel="noopener noreferrer" href="https://github.com/sruthik27/relay-network-lab/issues/new?title=Preview%2003%20feedback&amp;body=Browser%20and%20station%3A%20%0A%0AWhat%20I%20tried%3A%20%0A%0AWhat%20happened%3A%20%0A%0AWhat%20I%20expected%3A%20">Open a public issue ↗</a></p>
-<p>Prefer private feedback? Send your comments directly to the person who shared this link. The lab does not upload your session. Refreshing starts over.</p></section>
+<p><a class="gold" target="_blank" rel="noopener noreferrer" href="https://github.com/sruthik27/relay-network-lab/issues/new?title=Preview%2004%20feedback&amp;body=Browser%20and%20station%3A%20%0A%0AWhat%20I%20tried%3A%20%0A%0AWhat%20happened%3A%20%0A%0AWhat%20I%20expected%3A%20">Open a public issue ↗</a></p>
+<p>Prefer private feedback? Send your comments directly to the person who shared this link. The lab does not upload your session. Progress is saved in this browser.</p></section>
 <section id="manual"><small>FIELD NOTES &nbsp; / &nbsp; 01</small><h2>Two hosts, one switch</h2>
 <p>A network lets devices exchange information. This lab is an isolated room where you can change a connection and inspect the result safely.</p>
 <h3>Receiving SW1</h3><p>Unpack the switch at the bench. This unit arrives with mounting ears. In rack A01 a temporary support holds it at U29 while you secure both ears to the prepared cage nuts. Select all four screw positions.</p>
@@ -110,6 +124,6 @@ copy running-config startup-config</pre></details>
 <ul><li>Use ports 1 and 2, in either order.</li><li>LT1 &nbsp; 10.10.10.10 /24</li><li>H1 &nbsp; 10.10.10.20 /24</li><li>Retain service after restarting SW1.</li></ul>
 <p>Run verification on isolated copies of your configuration. Your live session stays intact.</p>
 <button class="gold" id="verify">Verify commission</button><div id="results" aria-live="polite"></div></section>
-<section id="restart"><small>SESSION CONTROL</small><h2>Reset this lab?</h2><p>Resetting clears all connections, commands and switch settings, including the simulated startup configuration.</p><button class="gold" id="erase">Reset lab</button></section>
+<section id="restart"><small>SESSION CONTROL</small><h2>Reset this lab?</h2><p>Start a new lab with an unopened carton. When local saving is available, a “Before reset” checkpoint keeps your previous lab. Existing checkpoints stay available.</p><button class="gold" id="erase">Reset lab</button></section>
 </dialog>
 </main></body></html>
