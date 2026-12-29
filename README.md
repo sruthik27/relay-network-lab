@@ -2,7 +2,9 @@
 
 [Open the browser preview](https://sruthik27.github.io/relay-network-lab/) · [Give public feedback](https://github.com/sruthik27/relay-network-lab/issues/new)
 
-Early single-user preview 04. Use a desktop browser with WebGL 2, preferably Chrome. A fixed view is available on systems without WebGL 2. Start at Delivery. Keyboard shortcuts 1–6 switch stations. Escape returns to the room. Field notes contain optional instructions.
+Early single-user preview 08. Use a desktop browser with WebGL 2, preferably Chrome. A fixed view is available on systems without WebGL 2. Choose Assignments to start a guided shift, design a network or investigate an incident. Use 1–6 to switch stations, 7 for the board, 8 for the field kit, 9 for AP1 and 0 for the provider. Escape returns to the room from a station.
+
+Try Branch recovery, open Board and select Live topology. Add a note, then select View on wall in 3D. Move with WASD and drag to look. Click the board to edit it again. The diagram follows physical connections. Use the laptop for service tests. Diagrams, ink and sticky notes stay in your local checkpoints. Export a backup before moving between releases. Older versions may reject newer saves.
 
 The commands and network run inside a training simulation. No hardware, credentials or real IP addresses are needed. The shell supports a limited command set. Progress resumes automatically in the same browser profile. Open Checkpoints to save a named copy or export a JSON file to take to another device. Clearing site data removes local checkpoints. Terminal history is excluded. Anyone using the same browser profile can access these saves. Share feedback about how the hardware feels, any confusing steps and browser problems. GitHub issues are public, so omit private information.
 
