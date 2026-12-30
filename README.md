@@ -1,8 +1,8 @@
-# Relay Network Lab
+# Greenfield
 
 [Open the browser preview](https://sruthik27.github.io/relay-network-lab/) · [Give public feedback](https://github.com/sruthik27/relay-network-lab/issues/new)
 
-Early single-user preview 09. Use a desktop browser with WebGL 2, preferably Chrome. A fixed view is available on systems without WebGL 2. Choose Office campaign to start a guided shift, design a network or investigate an incident. Use 1–6 to switch stations, 7 for the board, 8 for the field kit, 9 for AP1 and 0 for the provider. Escape returns to the room from a station.
+Greenfield is a hands-on network lab simulator. Early single-user preview 09. Use a desktop browser with WebGL 2, preferably Chrome. A fixed view is available on systems without WebGL 2. Choose Office campaign to start a guided shift, design a network or investigate an incident. Use 1–6 to switch stations, 7 for the board, 8 for the field kit, 9 for AP1 and 0 for the provider. Escape returns to the room from a station.
 
 Playground saves a separate topology in this browser. Build a switch ring or a routed triangle, test a path and pull a link. The room checkpoint export covers the office only.
 
