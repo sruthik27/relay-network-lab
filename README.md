@@ -2,9 +2,11 @@
 
 [Open the browser preview](https://sruthik27.github.io/relay-network-lab/) · [Give public feedback](https://github.com/sruthik27/relay-network-lab/issues/new)
 
-Greenfield is a hands-on network lab simulator. Early single-user preview 10. Use a desktop browser with WebGL 2, preferably Chrome. A fixed view is available on systems without WebGL 2. Choose Learn from scratch for a short, resettable practice network. Send a ping, connect the PC, then see what changes when you separate the computers into different virtual networks. Start guided installation to build the real assignment in the simulation. Open Guide for hints and Assisted controls. In Serial Terminal, Step help explains the goal and reveals a command only on request. Branch offers Next check for office services.
+Greenfield is a hands-on network lab simulator. Early single-user preview 11. Use a desktop browser with WebGL 2, preferably Chrome. A fixed view is available on systems without WebGL 2. Choose Learn from scratch for a short, resettable practice network. Send a ping, connect the PC, then see what changes when you separate the computers into different virtual networks. Start guided installation to build the real assignment in the simulation. Open Guide for hints and Assisted controls. In Serial Terminal, Step help explains the goal and reveals a command only on request. Branch offers Next check for office services.
 
 Choose Engineer for independent design, Playground for a separate topology or Office campaign for assignments and recovery tickets. Use 1–6 to switch stations, 7 for the board, 8 for the field kit, 9 for AP1 and 0 for the provider. Escape returns to the room from a station.
+
+In Branch recovery try moving the green console plug. Keep USB connected to LT1 at Desk cables (5). At SW1 (3) choose USB console to detach it. At R1 (8) or AP1 (9) drag the green plug to Console and hold briefly. Open Serial Terminal on LT1 (6). Use 9600 baud for SW1 or R1 and 115200 for AP1. Type ? for help. An unpowered device will stay silent. Check SW1 port 4 and the PoE budget for AP1. Click the seated console plug to release it before moving it again. For remote administration use Terminal over the simulated network.
 
 Playground saves a separate topology in this browser. Build a switch ring or a routed triangle, test a path and pull a link. The room checkpoint export covers the office only.
 

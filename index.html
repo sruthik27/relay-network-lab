@@ -2,8 +2,8 @@
 <html lang="en"><head><meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; worker-src blob:; connect-src 'none'"><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="referrer" content="no-referrer"><meta name="robots" content="noindex,nofollow">
 <meta name="theme-color" content="#0c1216"><title>Greenfield · Network Lab</title>
-<link rel="icon" href="data:,">  <script type="module" crossorigin src="./assets/index-Dm6Y98lq.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-BSm-LwLY.css">
+<link rel="icon" href="data:,">  <script type="module" crossorigin src="./assets/index-Dzl3pp9Y.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-B-pQuyVq.css">
 </head>
 <body data-station="room">
 <main>
@@ -26,10 +26,17 @@
 <button class="target" id="boxSpot" data-go="carton"><i></i><span>SW1 <b>Delivery</b></span></button>
 <button class="target" id="swSpot" data-go="switch"><i></i><span>A01 <b>Rack</b></span></button>
 <button class="target" id="ltSpot" data-go="laptop"><i></i><span>LT1 <b>Laptop</b></span></button>
+<button class="target" id="mountSpot" hidden><i></i><span></span></button>
+<section id="load" hidden aria-label="Carried equipment">
+ <strong></strong>
+ <button id="placeLoad"><kbd>E</kbd><span></span></button>
+ <button id="returnLoad"><kbd>Q</kbd>Set down at bench</button>
+</section>
 <section id="handling" hidden>
  <div class="caption"><small id="part"></small><h2 id="task"></h2><p id="hint"></p></div>
  <div class="belt" id="actions">
    <div id="unbox"><button id="carton" class="gold"></button></div>
+   <div id="stores" hidden><button id="storeRouter"></button><button id="storeAP"></button></div>
    <button id="stow" hidden>Pack &amp; store carton</button>
    <div id="mount">
     <button id="align" class="gold">Slide into U29</button>
@@ -63,10 +70,11 @@
   </div>
   <div id="mail" class="pane" hidden></div><div id="branch" class="pane" hidden></div>
   <div id="shell" class="pane" hidden>
-    <pre id="shellLog" role="log">LT1 · Local network namespace</pre>
+    <pre id="shellLog" role="log">LT1 · Local network namespace
+Type help for device consoles, SSH and service tools.</pre>
     <form id="local"><label id="shellPrompt" for="linux">operator@lt1:~$</label><input id="linux" maxlength="160" autocomplete="off" spellcheck="false" aria-label="LT1 shell"></form>
   </div>
-  <div id="terminal" class="pane"><pre id="log" role="log"></pre>
+  <div id="terminal" class="pane"><label class="serialRate" hidden>Port speed <select id="serialRate"><option value="9600">9600</option><option value="115200">115200</option></select> baud · 8N1</label><pre id="log" role="log"></pre>
     <form id="command"><label id="prompt" for="cmd">Offline</label><input id="cmd" maxlength="160" autocomplete="off" spellcheck="false" autocapitalize="off" aria-label="Switch console command" disabled></form>
     <div id="offline"><span></span><button id="connect">Inspect cables</button></div>
   </div>
@@ -81,7 +89,7 @@
 <button data-go="desk"><kbd>5</kbd>Cables</button>
 <button data-go="laptop"><kbd>6</kbd>Laptop</button>
 <button id="boardOpen"><kbd>7</kbd>Board</button>
-<button data-go="router"><kbd>8</kbd>Field kit</button>
+<button data-go="router"><kbd>8</kbd><span class="fieldTitle">Field kit /</span> Stores</button>
 </nav>
 <div id="controls"></div><div id="mode"></div>
 <dialog id="drawer"><button id="close" aria-label="Close">×</button>
