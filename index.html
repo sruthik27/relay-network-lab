@@ -2,8 +2,9 @@
 <html lang="en"><head><meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; worker-src blob: 'self'; connect-src 'none'"><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="referrer" content="no-referrer"><meta name="robots" content="noindex,nofollow">
 <meta name="theme-color" content="#0c1216"><title>Greenfield · Network Lab</title>
-<link rel="icon" href="data:,">  <script type="module" crossorigin src="./assets/index-BSf35eEQ.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-CFv4VOVu.css">
+<link rel="icon" href="data:,">  <script type="module" crossorigin src="./assets/main-DViIt5zp.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/saves-BEy-LdYP.js">
+  <link rel="stylesheet" crossorigin href="./assets/main-CFv4VOVu.css">
 </head>
 <body data-station="room">
 <main>
@@ -104,6 +105,7 @@ Type help for device consoles, SSH and service tools.</pre>
 <div class="saveControls"><button id="exportSave">Export current lab</button><button id="importSave">Resume from file</button><input hidden type="file" accept=".json,application/json" id="saveFile"></div>
 <div class="saveControls"><button id="offlineKit">Keep offline copy</button><button id="forgetKit" hidden>Remove offline files</button></div>
 <p id="offlineInfo" role="status"></p>
+<button id="cloudSaves">☁ &nbsp; Cloud save · Sign in ↗</button>
 <h3>Saved checkpoints</h3>
 <p>Resuming keeps a backup of your current lab. A checkpoint preserves unsaved edits without copying them to switch startup.</p>
 <div id="saveList"></div>
@@ -113,7 +115,7 @@ Type help for device consoles, SSH and service tools.</pre>
 <p>What felt like handling real equipment? Where did you hesitate or get stuck?</p>
 <p>Include your browser, the station and what you expected. GitHub issues are public and require a GitHub account. Leave out real credentials, device names and network information.</p>
 <p><a class="gold" target="_blank" rel="noopener noreferrer" href="https://github.com/sruthik27/relay-network-lab/issues/new?title=Greenfield%20Preview%2012%20feedback&amp;body=Browser%20and%20station%3A%20%0A%0AWhat%20I%20tried%3A%20%0A%0AWhat%20happened%3A%20%0A%0AWhat%20I%20expected%3A%20">Open a public issue ↗</a></p>
-<p>Prefer private feedback? Send your comments directly to the person who shared this link. The lab does not upload your session. Progress is saved in this browser.</p></section>
+<p>Prefer private feedback? Send your comments directly to the person who shared this link. Progress stays in this browser unless you choose to save to the cloud.</p></section>
 <section id="manual"><small>FIELD NOTES &nbsp; / &nbsp; 01</small><h2>Two hosts, one switch</h2>
 <p>A network lets devices exchange information. This lab is an isolated room where you can change a connection and inspect the result safely.</p>
 <h3>Receiving SW1</h3><p>In Hands-on mode, pull the tape left, fold down the flaps and lift the foam. First shift requires a bench test and mounting ears from the accessory tray. Lift the chassis upward and carry it to the rack. In rack A01 a temporary support holds it at U29 while you secure both ears to the prepared cage nuts. Push the switch up into the support. Turn clockwise in short strokes, hold steady for a second and release, or press F. Reverse or use Shift + F to remove a screw. Assisted mode adds direct buttons.</p>

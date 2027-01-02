@@ -19,3 +19,7 @@ Try Office campaign → All assignments & recovery tickets → Branch recovery, 
 The commands and network run inside a training simulation. No hardware, credentials or real IP addresses are needed. The shell supports a limited command set. Progress resumes automatically in the same browser profile. Open Checkpoints to save a named copy or export a JSON file to take to another device. Clearing site data removes local checkpoints. Terminal history is excluded. Anyone using the same browser profile can access these saves. Share feedback about how the hardware feels, any confusing steps and browser problems. GitHub issues are public, so omit private information.
 
 This repository contains the compiled site. The [licenses](licenses/) include Babylon.js and the bundled fonts. Lighting uses [Studio Small 09 from Poly Haven](https://polyhaven.com/a/studio_small_09) under CC0. The switch and interface are fictional. No vendor firmware is distributed.
+
+## Optional cloud save
+
+Choose Cloud save to sign in with email through Amazon Cognito in Mumbai. Save your current office manually, then sign in on another device and choose Restore here. Configuration and simulated addresses are included. Use fictional data only. Notes, whiteboard, history, Playground and named backups stay local. One slot is shared across devices, so avoid simultaneous uploads. Clear cloud save removes the slot. Delete account removes the Cognito profile and cloud progress. Neither clears local saves.
