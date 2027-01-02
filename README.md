@@ -2,7 +2,11 @@
 
 [Open the browser preview](https://sruthik27.github.io/relay-network-lab/) · [Give public feedback](https://github.com/sruthik27/relay-network-lab/issues/new)
 
-Greenfield is a hands-on network lab simulator. Early single-user preview 11. Use a desktop browser with WebGL 2, preferably Chrome. A fixed view is available on systems without WebGL 2. Choose Learn from scratch for a short, resettable practice network. Send a ping, connect the PC, then see what changes when you separate the computers into different virtual networks. Start guided installation to build the real assignment in the simulation. Open Guide for hints and Assisted controls. In Serial Terminal, Step help explains the goal and reveals a command only on request. Branch offers Next check for office services.
+Greenfield is a hands-on network lab simulator. Early single-user preview 12. Use a desktop browser with WebGL 2, preferably Chrome. A fixed view is available on systems without WebGL 2. Choose Learn from scratch for a short, resettable practice network. Send a ping, connect the PC, then see what changes when you separate the computers into different virtual networks. Start guided installation to build the real assignment in the simulation. Open Guide for hints and Assisted controls. In Serial Terminal, Step help explains the goal and reveals a command only on request. Branch offers Next check for office services.
+
+Open Office campaign to browse all six chapters. Opening day contains five missions in one guided shift. On call offers branch recovery and AP replacement. The four chapters marked Future release are previews only. No dates are promised.
+
+In Mail → Change record, review the timeline or fork a saved observation. Checkpoints offers optional offline files. Wait for Ready before disconnecting. Save files include change notes and simulated network history. Keep personal details and credentials out.
 
 Choose Engineer for independent design, Playground for a separate topology or Office campaign for assignments and recovery tickets. Use 1–6 to switch stations, 7 for the board, 8 for the field kit, 9 for AP1 and 0 for the provider. Escape returns to the room from a station.
 
